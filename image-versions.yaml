@@ -6,7 +6,7 @@ images:
   - name: fedora-toolbox-systemd-main-43
     image: ghcr.io/nyahstack/fedora-toolbox-systemd-main
     tag: 43
-    digest: sha256:2e452f8e81067ad7a060aee37f3a7471b8dce79e9db80d5dd48698f94b04a9b8
+    digest: sha256:8899f88dc314e6947dcbfd652ffd8537a6d02d7bd35e6dc4ed40f77f7520496a
   - name: fedora-toolbox-systemd-main-44
     image: ghcr.io/nyahstack/fedora-toolbox-systemd-main
     tag: 44
